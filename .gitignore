@@ -1,0 +1,19 @@
+# 実物メディアは絶対に入れない（容量・プライバシー）
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mp4
+*.mov
+*.zip
+thumbs/
+takeout/
+
+# ローカル生成物・秘密情報
+.env
+*.token
+index-raw.json
+
+# 章データの実物（日付・場所・GPS）はコードと分離して入れない
+data/*.json
+!data/sample.json
